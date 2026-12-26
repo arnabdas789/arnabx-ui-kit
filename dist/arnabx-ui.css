@@ -1,0 +1,6 @@
+:root { --nx-primary: #38bdf8; --nx-bg: #090d16; --nx-surface: #111827; --nx-border: #1f2937; --nx-radius: 12px; }
+.nx-card { background: var(--nx-surface); border: 1px solid var(--nx-border); border-radius: var(--nx-radius); padding: 1.25rem; color: #f8fafc; transition: 0.2s; }
+.nx-card:hover { border-color: var(--nx-primary); transform: translateY(-2px); }
+.nx-btn { background: var(--nx-primary); color: #050811; border: none; padding: 0.6rem 1.2rem; border-radius: calc(var(--nx-radius) - 4px); font-weight: 700; cursor: pointer; }
+.nx-badge { background: rgba(56,189,248,0.15); color: var(--nx-primary); border: 1px solid var(--nx-primary); padding: 0.2rem 0.7rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; }
+.nx-input { background: var(--nx-bg); border: 1px solid var(--nx-border); color: #fff; padding: 0.65rem; border-radius: calc(var(--nx-radius) - 4px); width: 100%; }

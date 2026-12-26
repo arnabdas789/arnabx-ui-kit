@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>ArnabX UI Kit | Zero-Dependency Design System</title>
+  <link rel="stylesheet" href="dist/arnabx-ui.css">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
+    body{background:#050811;color:#f8fafc;padding:1.5rem;max-width:1150px;margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.5rem;border-bottom:1px solid #1e293b;padding-bottom:1rem}
+    .controls{display:flex;gap:1rem;align-items:center;background:#111827;padding:0.8rem 1.2rem;border-radius:12px;border:1px solid #1f2937;margin-bottom:1.5rem;flex-wrap:wrap}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem}
+    .preview{margin:1rem 0;padding:1rem;background:#050811;border-radius:8px;border:1px dashed #334155}
+    .copy{background:#1e293b;color:#38bdf8;border:1px solid #334155;padding:0.5rem 0.9rem;border-radius:8px;cursor:pointer;font-size:0.85rem;width:100%}
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1>🎨 ArnabX UI Kit</h1><p style="color:#94a3b8;font-size:0.9rem">Zero-Dependency CSS Design System & Interactive Component Playground</p></div>
+    <span class="nx-badge">v1.0 · Pure CSS</span>
+  </header>
+  <div class="controls">
+    <label>Accent Color: <input type="color" id="col" value="#38bdf8" oninput="document.documentElement.style.setProperty('--nx-primary',this.value)"></label>
+    <label>Radius: <input type="range" min="0" max="24" value="12" oninput="document.documentElement.style.setProperty('--nx-radius',this.value+'px')"></label>
+  </div>
+  <div class="grid">
+    <div class="nx-card">
+      <h3>🔘 Primary Action Button</h3>
+      <div class="preview"><button class="nx-btn">Launch App</button></div>
+      <button class="copy" onclick="cp('<button class=&quot;nx-btn&quot;>Launch App</button>',this)">Copy HTML</button>
+    </div>
+    <div class="nx-card">
+      <h3>🏷️ Status Pill Badge</h3>
+      <div class="preview"><span class="nx-badge">● System Online</span></div>
+      <button class="copy" onclick="cp('<span class=&quot;nx-badge&quot;>● System Online</span>',this)">Copy HTML</button>
+    </div>
+    <div class="nx-card">
+      <h3>📦 Interactive Glass Card</h3>
+      <div class="preview"><div class="nx-card"><h4>Card Title</h4><p style="color:#94a3b8;font-size:0.85rem">Hover for accent glow</p></div></div>
+      <button class="copy" onclick="cp('<div class=&quot;nx-card&quot;><h4>Card Title</h4><p>Content</p></div>',this)">Copy HTML</button>
+    </div>
+    <div class="nx-card">
+      <h3>⌨️ Styled Form Input</h3>
+      <div class="preview"><input class="nx-input" placeholder="Enter email..."></div>
+      <button class="copy" onclick="cp('<input class=&quot;nx-input&quot; placeholder=&quot;Enter email...&quot;>',this)">Copy HTML</button>
+    </div>
+  </div>
+  <script>
+    function cp(code,btn){navigator.clipboard.writeText(code);btn.textContent='✅ Copied!';setTimeout(()=>btn.textContent='Copy HTML',1500);}
+  </script>
+</body>
+</html>
