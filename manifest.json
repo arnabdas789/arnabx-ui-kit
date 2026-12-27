@@ -1,9 +1,8 @@
 {
-  "name": "ArnabX UI Kit",
-  "short_name": "UI Kit",
-  "description": "Zero-Dependency CSS Design System & Component Playground",
-  "start_url": "./",
+  "name": "Ui Kit",
+  "short_name": "Ui Kit",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#050811",
+  "background_color": "#0f172a",
   "theme_color": "#38bdf8"
 }
